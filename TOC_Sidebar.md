@@ -4,7 +4,7 @@
 
 <ul>
 
-<li>[Step 1: Setting up the Application] (https://github.com/abhinavGC/abhinavGC-github.io/wiki/Step-1)</li>
+<li>[Step 1] (https://github.com/abhinavGC/abhinavGC-github.io/wiki/Step-1:-Setting-up-an-Application)</li>
 
 <li>Child Topic 2</li>
 
