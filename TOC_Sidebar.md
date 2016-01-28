@@ -8,7 +8,7 @@
 
 <li>[GitHub Pages](https://pages.github.com/)</li>
 
-<li>Features[Features](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Features)</li>
+<li>[Features](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Features)</li>
 
 </ul>
 
