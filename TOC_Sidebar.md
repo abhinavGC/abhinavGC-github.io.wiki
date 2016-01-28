@@ -4,7 +4,7 @@
 
 <ul>
 
-<li>Child Topic 1</li>
+<li>Step 1: Setting up the Application</li>
 
 <li>Child Topic 2</li>
 
