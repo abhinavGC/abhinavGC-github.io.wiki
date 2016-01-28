@@ -6,7 +6,7 @@
 
 <li>Step 1</li>
 
-<li>[GitHub Pages](https://pages.github.com/)</li>
+<li>[GitHub Pages](https://pages.github.com/) </li>
 
 <li>[Features](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Features)</li>
 
