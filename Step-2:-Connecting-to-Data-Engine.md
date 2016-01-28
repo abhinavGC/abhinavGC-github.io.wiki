@@ -2,43 +2,10 @@
 FlexPivotPage control to&nbsp;<a href="C1.Win.FlexPivot.4~C1.DataEngine_namespace.html">C1DataEngine</a>.</p>
 
 <p>To connect the FlexPivotPage control to&nbsp;<a href="C1.Win.FlexPivot.4~C1.DataEngine_namespace.html">C1DataEngine</a>, perform the following
-steps.&nbsp;</p>
+steps.</p>
 
 <ol>
-    <li>Switch to the code view&nbsp;i.e. Form1.cs and initialize the C1DataEngine using the following code within the form's constructor.
-
-        <innovasys:widget layout="block" type="Tab Strip">
-            <innovasys:widgetproperty layout="block" name="Content">
-                <innovasys:widget layout="block" type="Colorized Example Code From File (Tab Style)">
-                    <innovasys:widgetproperty layout="block" name="Content">Type your example code here. It will be automatically colorized when you switch to
-                    Preview or build the help system.</innovasys:widgetproperty>
-
-                    <innovasys:widgetproperty layout="inline" name="Title">Visual Basic</innovasys:widgetproperty>
-
-                    <innovasys:widgetproperty layout="inline" name="LanguageName">VB</innovasys:widgetproperty>
-
-                    <innovasys:widgetproperty layout="inline" name="Filename">
-                    Projects\FlexPivotDataEngine_VB\FlexPivotDataEngine_VB\Form1.vb</innovasys:widgetproperty>
-
-                    <innovasys:widgetproperty layout="inline" name="Region">InitializeDataEngine</innovasys:widgetproperty>
-                </innovasys:widget>
-
-                <innovasys:widget layout="block" type="Colorized Example Code From File (Tab Style)">
-                    <innovasys:widgetproperty layout="block" name="Content">Type your example code here. It will be automatically colorized when you switch to
-                    Preview or build the help system.</innovasys:widgetproperty>
-
-                    <innovasys:widgetproperty layout="inline" name="Title">C#</innovasys:widgetproperty>
-
-                    <innovasys:widgetproperty layout="inline" name="LanguageName">CS</innovasys:widgetproperty>
-
-                    <innovasys:widgetproperty layout="inline" name="Filename">
-                    Projects\FlexPivot_DataEngineQuickStart\FlexPivot_DataEngineQuickStart\Form1.cs</innovasys:widgetproperty>
-
-                    <innovasys:widgetproperty layout="inline" name="Region">InitializeDataEngine</innovasys:widgetproperty>
-                </innovasys:widget>
-            </innovasys:widgetproperty>
-        </innovasys:widget>
-    </li>
+    <li>Switch to the code view&nbsp;i.e. Form1.cs and initialize the C1DataEngine using the following code within the form's constructor.</li>
 
     <li>Initialize full path to the folder where the DataEngine stores data in files, and an SQL connection above the Form's constructor using the following
     code.
