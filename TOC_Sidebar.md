@@ -1,58 +1,9 @@
-<ul>
-
-<li>Topic 1
-
-<ul>
-
-<li>Step 1</li>
-
-<li>[GitHub Pages](https://pages.github.com/) </li>
-
-<li>[Features](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Features)</li>
-
-</ul>
-
-</li>
-
-<li>Topic 2
-
-<ul>
-
-<li>Child Topic 1</li>
-
-<li>Child Topic 2</li>
-
-<li>Child Topic 3</li>
-
-</ul>
-
-</li>
-
-<li>Topic 3
-
-<ul>
-
-<li>Child Topic 1</li>
-
-<li>Child Topic 2</li>
-
-<li>Child Topic 3</li>
-
-</ul>
-
-</li>
-
-<li>Topic 2
-
-<ul>
-
-<li>Child Topic 1</li>
-
-<li>Child Topic 2</li>
-
-<li>Child Topic 3</li>
-
-</ul>
-</li>
-
-</ul>
+1. Getting Started
+  1. Features
+  2. Quick Start
+    * Step 1
+2. Push my commits to GitHub
+3. Open a pull request
+  * Describe my changes
+  * Mention all the members of my team
+    * Ask for feedback
