@@ -4,7 +4,7 @@
 
 <ul>
 
-<li>[GitHub Pages] (https://pages.github.com/)</li>
+<li>GitHub Pages</li>
 
 <li>Child Topic 2</li>
 
