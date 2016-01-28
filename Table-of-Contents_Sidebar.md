@@ -1,9 +1,9 @@
-* FlexPivot for WinForms Overview
-  * Help with WinForms Edition
-  * What is FlexPivot
-* Introduction to FlexPivot
-* Key Features
-* Quick Start
-  * Step 1: Setting up the Application
-  * Step 2: Connecting to Data Engine
-  * Step 3: Creating Different Views at Runtime
+* [FlexPivot for WinForms Overview](https://github.com/abhinavGC/abhinavGC-github.io/wiki/FlexPivot-for-WinForms-Overview)
+  * [Help with WinForms Edition](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Help-with--WinForms-Edition)
+  * [What is FlexPivot](https://github.com/abhinavGC/abhinavGC-github.io/wiki/What-is-FlexPivot)
+* [Introduction to FlexPivot](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Introduction-to-FlexPivot)
+* [Key Features](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Key-Features)
+* [Quick Start](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Quick-Start-:-FlexPivot-for-WinForms)
+  * [Step 1: Setting up the Application](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Step-1:-Setting-up-the-Application)
+  * [Step 2: Connecting to Data Engine](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Step-2:-Connecting-to-Data-Engine)
+  * [Step 3: Creating Different Views at Runtime](https://github.com/abhinavGC/abhinavGC-github.io/wiki/Step-3:-Creating-Different-Views-at-Runtime)
