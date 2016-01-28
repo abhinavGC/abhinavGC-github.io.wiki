@@ -1,5 +1,5 @@
 1. Getting Started
-  1. Features
+  1. 
   2. Quick Start
     * Step 1
 2. Push my commits to GitHub
