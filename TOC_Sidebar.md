@@ -4,7 +4,7 @@
 
 <ul>
 
-<li>Step 1</li>
+<li>[GitHub Pages] (https://pages.github.com/)</li>
 
 <li>Child Topic 2</li>
 
